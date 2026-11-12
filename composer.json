@@ -1,0 +1,81 @@
+{
+    "name": "smcstylus/module-shop-filters",
+    "description": "SMCstylus Shop Filters (Magento 2) – layered navigation with multi-value filters, AJAX product list, price slider and category tree, every setting per store view.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "MIT",
+    "require": {
+        "php": "~8.1.0||~8.2.0",
+        "magento/framework": "*",
+        "smcstylus/module-main-core": ">=1.27.0",
+        "magento/module-catalog": "*",
+        "magento/module-catalog-search": "*",
+        "magento/module-layered-navigation": "*",
+        "magento/module-swatches": "*",
+        "magento/module-wishlist": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "SMCstylus\\ShopFilters\\": ""
+        }
+    },
+    "authors": [
+        {
+            "name": "Mihai Calin Simion",
+            "email": "simion.mihai.calin@gmail.com",
+            "homepage": "https://smcstylus.com",
+            "role": "Lead Developer"
+        },
+        {
+            "name": "SMCstylus Dev Team",
+            "homepage": "https://www.smcstylus.com/",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/smcstylus/magento2-shop-filters/issues",
+        "source": "https://github.com/smcstylus/magento2-shop-filters"
+    },
+    "homepage": "https://github.com/smcstylus/magento2-shop-filters",
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "extra": {
+        "map": [
+            [
+                "*",
+                "SMCstylus/ShopFilters"
+            ]
+        ],
+        "smcstylus": {
+            "icon_class": "ri-equalizer-line",
+            "menu_group": "catalog",
+            "release_date": "2026-11-12",
+            "urls": {
+                "repository": "https://github.com/smcstylus/magento2-shop-filters",
+                "docs": "https://github.com/smcstylus/magento2-shop-filters#readme",
+                "changelog": "https://github.com/smcstylus/magento2-shop-filters/blob/main/CHANGELOG.md"
+            },
+            "magento": {
+                "min": "2.4.6",
+                "maxTested": "2.4.6-p15"
+            },
+            "php": {
+                "min": "8.1",
+                "maxTested": "8.2"
+            },
+            "requires": [
+                "SMCstylus_MainCore>=1.27.0"
+            ],
+            "keywords": [
+                "magento2",
+                "layered-navigation",
+                "filters",
+                "ajax",
+                "smcstylus"
+            ]
+        }
+    }
+}

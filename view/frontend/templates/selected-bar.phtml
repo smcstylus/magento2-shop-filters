@@ -1,0 +1,25 @@
+<?php
+/**
+ * SMCstylus_ShopFilters – selected-filters bar: a chip per active value (click removes that value), Clear all.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-shop-filters
+ */
+/** @var \SMCstylus\ShopFilters\Block\Navigation\SelectedBar $block */
+/** @var \Magento\Framework\Escaper $escaper */
+?>
+<div class="smc-sf-selbar" role="region" aria-label="<?= $escaper->escapeHtmlAttr(__('Selected filters')) ?>">
+    <?php foreach ($block->getChips() as $chip): ?>
+        <a class="smc-sf-chip" rel="nofollow" href="<?= $escaper->escapeUrl($chip['url']) ?>"
+           title="<?= $escaper->escapeHtmlAttr(__('Remove')) ?>">
+            <span class="smc-sf-chip-name"><?= $escaper->escapeHtml(__($chip['filter'])) ?>:</span>
+            <?= $escaper->escapeHtml($chip['label']) ?>
+            <span class="smc-sf-chip-x" aria-hidden="true">&times;</span>
+        </a>
+    <?php endforeach; ?>
+    <a class="smc-sf-chip-clear" rel="nofollow" href="<?= $escaper->escapeUrl($block->getClearUrl()) ?>">
+        <?= $escaper->escapeHtml(__('Clear all')) ?>
+    </a>
+</div>

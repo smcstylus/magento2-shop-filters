@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_ShopFilters – search pages: wrapper blocks and templates of the filter markup.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-shop-filters
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceBlock name="catalogsearch.leftnav">
+            <action method="setTemplate">
+                <argument name="template" xsi:type="string">SMCstylus_ShopFilters::layer/view.phtml</argument>
+            </action>
+            <block class="SMCstylus\ShopFilters\Block\Navigation\Config" name="smc.shopfilters.config" as="smc_config"/>
+        </referenceBlock>
+        <referenceBlock name="catalogsearch.navigation.renderer">
+            <action method="setTemplate">
+                <argument name="template" xsi:type="string">SMCstylus_ShopFilters::layer/filter.phtml</argument>
+            </action>
+            <arguments>
+                <argument name="smc_counter" xsi:type="object">SMCstylus\ShopFilters\ViewModel\Counter</argument>
+            </arguments>
+        </referenceBlock>
+        <referenceContainer name="content">
+            <block class="Magento\Framework\View\Element\Template" name="smc.shopfilters.products"
+                   template="SMCstylus_ShopFilters::layer/wrapper-products.phtml">
+                <block class="SMCstylus\ShopFilters\Block\Navigation\SelectedBar" name="smc.shopfilters.selected" template="SMCstylus_ShopFilters::selected-bar.phtml"/>
+                <block class="SMCstylus\ShopFilters\Block\Navigation\Infinite" name="smc.shopfilters.infinite"
+                       template="SMCstylus_ShopFilters::infinite.phtml"/>
+            </block>
+        </referenceContainer>
+        <referenceContainer name="sidebar.main">
+            <block class="Magento\Framework\View\Element\Template" name="smc.shopfilters.navigation"
+                   template="SMCstylus_ShopFilters::layer/wrapper-navigation.phtml"/>
+        </referenceContainer>
+        <move element="search.result" destination="smc.shopfilters.products" before="-"/>
+        <move element="smc.shopfilters.selected" destination="smc.shopfilters.products" before="-"/>
+        <move element="catalogsearch.leftnav" destination="smc.shopfilters.navigation"/>
+    </body>
+</page>

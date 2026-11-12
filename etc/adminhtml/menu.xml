@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_ShopFilters – Admin Menu Configuration.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-shop-filters
+ *
+ *  • Shop Filters (non-clickable section)
+ *      ├ Configuration
+ *      ├ Help
+ *      └ About
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="SMCstylus_ShopFilters::section" title="Shop Filters" module="SMCstylus_ShopFilters"
+             parent="SMCstylus_MainCore::root" sortOrder="420" resource="Magento_Backend::admin"/>
+        <add id="SMCstylus_ShopFilters::config" title="Configuration" module="SMCstylus_ShopFilters"
+             parent="SMCstylus_ShopFilters::section" action="adminhtml/system_config/edit/section/smc_shopfilters"
+             sortOrder="421" resource="SMCstylus_ShopFilters::config"/>
+        <add id="SMCstylus_ShopFilters::help" title="Help" module="SMCstylus_ShopFilters"
+             parent="SMCstylus_ShopFilters::section" action="smcshopfilters/help/index" sortOrder="422"
+             resource="SMCstylus_ShopFilters::help"/>
+        <add id="SMCstylus_ShopFilters::about" title="About" module="SMCstylus_ShopFilters"
+             parent="SMCstylus_ShopFilters::section" action="smcshopfilters/about/index" sortOrder="423"
+             resource="SMCstylus_ShopFilters::about"/>
+    </menu>
+</config>

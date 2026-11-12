@@ -1,0 +1,20 @@
+<?php
+/**
+ * SMCstylus_ShopFilters – infinite pagination marker: the widget loads the next page into the list; the link is the
+ * plain next page without JavaScript.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-shop-filters
+ */
+/** @var \SMCstylus\ShopFilters\Block\Navigation\Infinite $block */
+/** @var \Magento\Framework\Escaper $escaper */
+$next = $block->getNextUrl();
+?>
+<div class="smc-sf-infinite" data-mode="<?= $escaper->escapeHtmlAttr($block->getMode()) ?>"
+     data-page="<?= (int)$block->getCurrentPage() ?>" data-next="<?= $escaper->escapeUrl($next) ?>">
+    <a class="action primary smc-sf-load-more"<?php if ($next !== ''): ?> href="<?= $escaper->escapeUrl($next) ?>"<?php endif; ?>
+       rel="next"><span><?= $escaper->escapeHtml(__('Load more')) ?></span></a>
+    <span class="smc-sf-loading" hidden><?= $escaper->escapeHtml(__('Loading…')) ?></span>
+</div>

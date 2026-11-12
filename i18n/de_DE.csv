@@ -1,0 +1,184 @@
+item,Artikel
+items,Artikel
+Shop Filters,Shop-Filter
+General,Allgemein
+Enabled,Aktiviert
+No: this store view uses the stock Magento layered navigation.,Nein: diese Store View nutzt die Standard-Filternavigation von Magento.
+Load Products with AJAX,Produkte mit AJAX laden
+No: every filter click reloads the page.,Nein: jeder Klick auf einen Filter lädt die Seite neu.
+AJAX Wishlist,Wunschliste per AJAX
+Add to the wishlist from the product list without leaving the page.,"Aus der Produktliste zur Wunschliste hinzufügen, ohne die Seite zu verlassen."
+Display,Anzeige
+Product Counter,Produktzähler
+What is shown after each filter value.,Was nach jedem Filterwert angezeigt wird.
+Selected Filters Bar,Leiste mit gewählten Filtern
+Chips with the chosen values above the product list.,Chips mit den gewählten Werten über der Produktliste.
+Mobile Drawer,Mobile Schublade
+Filters open in a side drawer on phones.,Auf dem Telefon öffnen sich die Filter in einer seitlichen Schublade.
+Keep Scroll Position,Scrollposition beibehalten
+The page does not jump to the top after a filter click.,Die Seite springt nach einem Filterklick nicht nach oben.
+Infinite Pagination,Endlose Paginierung
+Mode,Modus
+"Off, a Load more button, or loading on scroll.","Aus, eine Schaltfläche Mehr laden oder Laden beim Scrollen."
+Price,Preis
+Price Slider,Preisregler
+A slider for the price filter.,Ein Regler für den Preisfilter.
+Category Filter,Kategoriefilter
+Render as Tree,Als Baum anzeigen
+Show the category filter as a tree instead of a flat list.,Zeigt den Kategoriefilter als Baum statt als flache Liste.
+Tree Depth,Baumtiefe
+1 to 5 levels.,1 bis 5 Ebenen.
+Start From,Beginnen bei
+"The root category, or the current one.",Die Stammkategorie oder die aktuelle.
+Expand All,Alle aufklappen
+Open all tree branches at once.,Öffnet alle Zweige des Baums auf einmal.
+Filters,Filter
+Single-Value Attributes,Attribute mit einem Wert
+These filters allow ONE value at a time. Every other filter allows several.,Diese Filter erlauben EINEN Wert gleichzeitig. Alle anderen erlauben mehrere.
+Limits,Limits
+Root category,Stammkategorie
+Current category,Aktuelle Kategorie
+Off,Aus
+Load more button,Schaltfläche Mehr laden
+Load on scroll,Laden beim Scrollen
+Hidden,Ausgeblendet
+Number,Zahl
+Number and text,Zahl und Text
+Hidden filters,Ausgeblendete Filter
+"Run setup:upgrade, then setup:di:compile in production mode.","setup:upgrade ausführen, dann setup:di:compile im Production-Modus."
+SMCstylus Shop Filters - About,SMCstylus Shop Filters - Über
+SMCstylus Shop Filters - Help,SMCstylus Shop Filters - Hilfe
+What it does,Was es tut
+Install,Installation
+Configure,Konfiguration
+Shop By,Einkaufen nach
+Shopping Options,Einkaufsoptionen
+Clear All,Alle löschen
+Minimum price,Mindestpreis
+Maximum price,Höchstpreis
+Load more,Mehr laden
+Loading…,Wird geladen…
+Close,Schließen
+Show results,Ergebnisse anzeigen
+Selected filters,Ausgewählte Filter
+Remove,Entfernen
+Clear all,Alle löschen
+A Load more button or loading on scroll.,Ein Schaltfläche Mehr laden oder Nachladen beim Scrollen.
+A change of a setting has no effect,Eine geänderte Einstellung hat keine Wirkung
+A filter does not appear,Ein Filter erscheint nicht
+A logged-in customer adds to the wishlist or the compare list from the product list and stays on the page.,Ein angemeldeter Kunde fügt aus der Produktliste zum Wunschliste oder zur Vergleichsliste hinzu und bleibt auf der Seite.
+A slider with number fields for the price filter.,Ein Schieberegler mit Zahlenfeldern für den Preisfilter.
+AJAX and cache,AJAX und Cache
+"AJAX is off for that store view, JavaScript is blocked, or an error occurred; the plain link keeps working.","AJAX ist für diese Store-Ansicht aus, JavaScript ist blockiert oder ein Fehler ist aufgetreten; der normale Link funktioniert weiterhin."
+AJAX that is cached,AJAX mit Cache
+AJAX wishlist,Wunschliste per AJAX
+AJAX wishlist and compare,Wunschliste per AJAX und Vergleich
+About,Über
+About Page,Über-Seite
+Add to the wishlist or compare list without leaving the page.,"Zum Wunschliste oder zur Vergleichsliste hinzufügen, ohne die Seite zu verlassen."
+After a filter click the page stays where it is. No: it scrolls to the start of the product list.,"Nach einem Filterklick bleibt die Seite, wo sie ist. Nein: Sie scrollt zum Anfang der Produktliste."
+"After the list is replaced, the module triggers contentUpdated on it, so the theme scripts (lazy loading, swatches, quick view, add to cart) initialise the new products.","Nach dem Austausch der Liste löst das Modul contentUpdated darauf aus, sodass die Theme-Skripte (Lazy Loading, Swatches, Schnellansicht, In den Warenkorb) die neuen Produkte initialisieren."
+All branches are open from the start. No: only the branch of the current category.,Alle Zweige sind von Anfang an geöffnet. Nein: nur der Zweig der aktuellen Kategorie.
+Below 768 px the filters open in a side drawer from a Filters button. The drawer stays open while you choose.,"Unter 768 px öffnen sich die Filter über einen Schaltfläche „Filter“ in einer Seitenleiste. Sie bleibt offen, während Sie auswählen."
+Category Filter > Expand All,Kategoriefilter > Alle aufklappen
+Category Filter > Render as Tree,Kategoriefilter > Als Baum anzeigen
+Category Filter > Start From,Kategoriefilter > Beginnen bei
+Category Filter > Tree Depth,Kategoriefilter > Baumtiefe
+Category filter as a tree,Kategoriefilter als Baum
+Category tree,Kategoriebaum
+Cause and fix,Ursache und Lösung
+"Chips with the chosen filters, a side drawer on phones, kept scroll position. All optional.","Chips mit den gewählten Filtern, eine Seitenleiste auf Smartphones, gemerkte Scrollposition. Alles optional."
+"Chips with the chosen values above the product list, each with a remove button, and Clear all.","Chips mit den gewählten Werten über der Produktliste, jeweils mit Entfernen-Button, und „Alle löschen“."
+Choose in the category form which filters a category does not show.,"Legen Sie im Kategorieformular fest, welche Filter eine Kategorie nicht anzeigt."
+Clicks reload the whole page,Klicks laden die ganze Seite neu
+Configuration,Konfiguration
+Default,Standard
+Display > Keep Scroll Position,Anzeige > Scrollposition beibehalten
+Display > Mobile Drawer,Anzeige > Mobile Schublade
+Display > Product Counter,Anzeige > Produktzähler
+Display > Selected Filters Bar,Anzeige > Leiste mit gewählten Filtern
+"Display Category Filter is off in Stores > Configuration > Catalog > Catalog > Layered Navigation, or Render as Tree is off.","Display Category Filter ist unter Stores > Configuration > Catalog > Catalog > Layered Navigation aus, oder Als Baum anzeigen ist aus."
+"Do it in one step, in a maintenance window: disable Mageplaza_LayeredNavigation and Mageplaza_AjaxLayer and enable SMCstylus_ShopFilters in the same run. They must never be enabled together: the filters would be drawn twice.","Erledigen Sie es in einem Schritt, in einem Wartungsfenster: Mageplaza_LayeredNavigation und Mageplaza_AjaxLayer deaktivieren und SMCstylus_ShopFilters im selben Durchlauf aktivieren. Sie dürfen nie gleichzeitig aktiv sein: die Filter würden doppelt dargestellt."
+"Every list, swatch and yes/no filter allows several values, combined with OR; different filters combine with AND. The counter of a value shows how many products you would get by adding it, and the other values of a filter you already use stay visible with their counters.","Jeder Listen-, Swatch- und Ja/Nein-Filter erlaubt mehrere Werte, die mit ODER verknüpft werden; verschiedene Filter werden mit UND verknüpft. Der Zähler eines Wertes zeigt, wie viele Produkte Sie beim Hinzufügen erhielten, und die anderen Werte eines bereits benutzten Filters bleiben mit ihren Zählern sichtbar."
+Every setting can differ for each store view.,Jede Einstellung kann für jede Store-Ansicht anders sein.
+"Filter clicks, sorting, page size and pagination update the list without reloading the page. No: every click loads the page.","Filterklicks, Sortierung, Anzahl pro Seite und Seitenwechsel aktualisieren die Liste ohne die Seite neu zu laden. Nein: jeder Klick lädt die Seite."
+"Filter links carry rel=""nofollow"". Canonical links stay the theme's.","Filterlinks tragen rel=""nofollow"". Canonical-Links bleiben die des Themes."
+Filters > Single-Value Attributes,Filter > Attribute mit einem Wert
+Filters in this list allow one value at a time (the next click replaces the value). Every other filter allows several.,Filter in dieser Liste erlauben jeweils einen Wert (der nächste Klick ersetzt den Wert). Alle anderen Filter erlauben mehrere.
+"Filters, sorting and pagination load through a GET request that Varnish and the page cache can serve.","Filter, Sortierung und Seitenwechsel laden über eine GET-Anfrage, die Varnish und der Seitencache ausliefern können."
+Flush the configuration and the full page caches (System > Cache Management).,Leeren Sie die Konfigurations- und Full-Page-Caches (System > Cache Management).
+"For a logged-in customer the heart (and compare) button of the product list sends a POST request with the form key, the customer stays on the page, the button changes to the added state, Magento's own message appears and the header counters refresh. A visitor who is not logged in gets the normal login page. On an error the browser opens the Magento link.","Bei einem angemeldeten Kunden sendet der Herz-Schaltfläche (und der Vergleichs-Button) der Produktliste eine POST-Anfrage mit dem Form-Key, der Kunde bleibt auf der Seite, der Schaltfläche wechselt in den Zustand „hinzugefügt“, Magentos eigene Meldung erscheint und die Zähler im Header werden aktualisiert. Ein nicht angemeldeter Besucher gelangt auf die normale Login-Seite. Bei einem Fehler öffnet der Browser den Magento-Link."
+General > AJAX Wishlist,Allgemein > Wunschliste per AJAX
+General > Enabled,Allgemein > Aktiviert
+General > Load Products with AJAX,Allgemein > Produkte mit AJAX laden
+Help,Hilfe
+Hide filters on a category,Filter in einer Kategorie ausblenden
+Hide filters per category,Filter pro Kategorie ausblenden
+"How many levels the tree shows, 1 to 5.","Wie viele Ebenen der Baum zeigt, 1 bis 5."
+"If Mageplaza Layered Navigation or Ajax Layer is installed, disable both modules in the same step. They must not run together.","Ist Mageplaza Layered Navigation oder Ajax Layer installiert, deaktivieren Sie beide Module im selben Schritt. Sie dürfen nicht zusammen laufen."
+"If the filter part of a link is not clean (invalid, duplicated, unsorted, too many values or filters, hidden on the category), the page answers with a 301 redirect to the clean form. The other parameters (p, product_list_order, product_list_limit, q, tracking parameters, parameters of other modules) are left as they came. An AJAX request is never redirected.","Ist der Filterteil eines Links nicht sauber (ungültig, doppelt, unsortiert, zu viele Werte oder Filter, in der Kategorie ausgeblendet), antwortet die Seite mit einer 301-Weiterleitung auf die saubere Form. Die übrigen Parameter (p, product_list_order, product_list_limit, q, Tracking-Parameter, Parameter anderer Module) bleiben unverändert. Eine AJAX-Anfrage wird nie weitergeleitet."
+"In the category form (Catalog > Categories, section Display Settings) the field Hidden filters lists the filters that are not shown on that category, and not accepted in its links either. It is per store view and empty by default.","Im Kategorieformular (Catalog > Categories, Abschnitt Display Settings) listet das Feld Ausgeblendete Filter die Filter auf, die in dieser Kategorie nicht angezeigt und in ihren Links auch nicht akzeptiert werden. Es gilt pro Store-Ansicht und ist standardmäßig leer."
+Infinite Pagination > Mode,Endlose Paginierung > Modus
+Infinite pagination,Endlose Paginierung
+Limits > Maximum Active Filters,Limits > Maximale Anzahl aktiver Filter
+Limits > Maximum Values per Filter,Limits > Maximale Werte pro Filter
+Load more button: the next page is added under the list when the button is clicked. Load on scroll: it is added when the visitor reaches the end of the list. The address does not change. On the first page the control takes the place of the pager; without JavaScript it is a plain link to the next page.,"Schaltfläche Mehr laden: Die nächste Seite wird beim Klick auf den Schaltfläche unter der Liste angefügt. Nachladen beim Scrollen: Sie wird angefügt, wenn der Besucher das Ende der Liste erreicht. Die Adresse ändert sich nicht. Auf der ersten Seite ersetzt das Bedienelement die Seitennavigation; ohne JavaScript ist es ein normaler Link zur nächsten Seite."
+Maximum Active Filters,Maximale Anzahl aktiver Filter
+Maximum Values per Filter,Maximale Werte pro Filter
+No,Nein
+"No: this store view uses the stock Magento layered navigation (no AJAX answer, no redirect, stock templates).","Nein: Diese Store-Ansicht nutzt die Standard-Filternavigation von Magento (keine AJAX-Antwort, keine Weiterleitung, Standard-Templates)."
+"Off, a Load more button under the list, or loading the next page when the visitor scrolls to the end.","Aus, ein Schaltfläche Mehr laden unter der Liste oder Nachladen der nächsten Seite, wenn der Besucher ans Ende scrollt."
+Only codes of filterable attributes and only option ids that exist are accepted; the rest is ignored.,Akzeptiert werden nur Codes filterbarer Attribute und nur existierende Options-IDs; der Rest wird ignoriert.
+Only valid values are accepted; unclean filter links redirect to the clean form. No inline script.,Nur gültige Werte werden akzeptiert; unsaubere Filterlinks leiten auf die saubere Form um. Kein Inline-Skript.
+Open Configuration and pick the options for each store view. Every setting is explained in Help.,Öffnen Sie die Konfiguration und wählen Sie die Optionen für jede Store-Ansicht. Jede Einstellung ist in der Hilfe erklärt.
+"Open them with the Configure button above (Stores > Configuration > SMCstylus > Shop Filters). Every setting can be changed per website and per store view, so each language can differ. The default is what a fresh install uses.","Öffnen Sie sie mit dem Schaltfläche Konfiguration oben (Stores > Configuration > SMCstylus > Shop Filters). Jede Einstellung lässt sich pro Website und pro Store-Ansicht ändern, sodass jede Sprache abweichen kann. Der Standardwert ist der einer Neuinstallation."
+"Optional: bar with the chosen filters, side drawer for filters on phones, kept scroll position.","Optional: Leiste mit den gewählten Filtern, Seitenleiste für Filter auf Smartphones, gemerkte Scrollposition."
+Per store view,Pro Store-Ansicht
+Price > Price Slider,Preis > Preisregler
+Price slider,Preisregler
+"Price slider, category filter as a tree, filters hidden per category, Load more button or loading on scroll.","Preisregler, Kategoriefilter als Baum, pro Kategorie ausgeblendete Filter, Schaltfläche Mehr laden oder Nachladen beim Scrollen."
+"Product list, sorting, page size and pagination load through a cacheable GET request, so Varnish and the built-in page cache serve repeated clicks.","Produktliste, Sortierung, Anzahl pro Seite und Seitenwechsel laden über eine cachebare GET-Anfrage, sodass Varnish und der integrierte Seitencache wiederholte Klicks ausliefern."
+Replace Mageplaza,Mageplaza ersetzen
+Replacing Mageplaza Layered Navigation,Mageplaza Layered Navigation ersetzen
+Root category: the tree starts at the store root. Current category: it starts at the category being browsed.,Wurzelkategorie: Der Baum beginnt an der Shop-Wurzel. Aktuelle Kategorie: Er beginnt bei der gerade angezeigten Kategorie.
+SMCstylus Modules,SMCstylus-Module
+Safe by default: only valid values are accepted and an unclean filter link redirects to its clean form.,Standardmäßig sicher: Nur gültige Werte werden akzeptiert und ein unsauberer Filterlink leitet auf seine saubere Form um.
+Safe links,Sichere Links
+Safety,Sicherheit
+Safety limit: a link with more filters is cut to this number and redirected.,Sicherheitsgrenze: Ein Link mit mehr Filtern wird auf diese Zahl gekürzt und weitergeleitet.
+Safety limit: a link with more filters is cut to this number.,Sicherheitsgrenze: Ein Link mit mehr Filtern wird auf diese Zahl gekürzt.
+Safety limit: a link with more values in one filter is cut to this number and redirected.,Sicherheitsgrenze: Ein Link mit mehr Werten in einem Filter wird auf diese Zahl gekürzt und weitergeleitet.
+Safety limit: a link with more values in one filter is cut to this number.,Sicherheitsgrenze: Ein Link mit mehr Werten in einem Filter wird auf diese Zahl gekürzt.
+"Selected bar, drawer, scroll","Leiste, Seitenleiste, Scrollen"
+Setting,Einstellung
+Settings,Einstellungen
+Several values in one filter,Mehrere Werte in einem Filter
+Several values per filter,Mehrere Werte pro Filter
+"Several values per filter: values of one filter are combined with OR, different filters with AND.","Mehrere Werte pro Filter: Werte eines Filters werden mit ODER verknüpft, verschiedene Filter mit UND."
+"Shop Filters replaces the layered navigation (the filters in the sidebar) of the category and search pages. A visitor can tick several values in one filter, the product list reloads without a full page load, and every setting can differ per store view.","Shop Filters ersetzt die Filternavigation (die Filter in der Seitenleiste) der Kategorie- und Suchseiten. Ein Besucher kann mehrere Werte in einem Filter anhaken, die Produktliste lädt ohne vollständigen Seitenaufruf neu, und jede Einstellung kann pro Store-Ansicht abweichen."
+Symptom,Symptom
+The Mageplaza layered navigation modules are still enabled. Disable them and run setup:upgrade.,Die Mageplaza-Module für die Filternavigation sind noch aktiv. Deaktivieren Sie sie und führen Sie setup:upgrade aus.
+"The address format is the same as Magento's own: ?color=83%2C85 (ids separated by a comma). Values are sorted, so 83,85 and 85,83 are the same page in the cache. Links from before the module keep working. To make a filter accept one value only, add it to Single-Value Attributes.","Das Adressformat ist das von Magento: ?color=83%2C85 (IDs durch Komma getrennt). Die Werte werden sortiert, daher sind 83,85 und 85,83 im Cache dieselbe Seite. Links aus der Zeit vor dem Modul funktionieren weiter. Damit ein Filter nur einen Wert annimmt, fügen Sie ihn zu Attribute mit einem Wert hinzu."
+"The attribute is not filterable for that page, it is listed in Hidden filters of the category, or no product of the list has a value for it.","Das Attribut ist für diese Seite nicht filterbar, steht unter Ausgeblendete Filter der Kategorie, oder kein Produkt der Liste hat einen Wert dafür."
+"The category filter as a nested tree, with depth and start level.","Der Kategoriefilter als verschachtelter Baum, mit Tiefe und Startebene."
+The category filter is a tree of nested categories instead of a flat list. It only appears when the category filter is shown (Stores > Configuration > Catalog > Catalog > Layered Navigation).,"Der Kategoriefilter ist ein Baum verschachtelter Kategorien statt einer einfachen Liste. Er erscheint nur, wenn der Kategoriefilter angezeigt wird (Stores > Configuration > Catalog > Catalog > Layered Navigation)."
+"The category filter itself must be on (Stores > Configuration > Catalog > Catalog > Layered Navigation > Display Category Filter). With Render as Tree the categories show nested, each branch opens and closes without JavaScript, and the branch of the current category is open. Use Start From and Tree Depth to choose the part of the tree, and Expand All to open everything.","Der Kategoriefilter selbst muss aktiv sein (Stores > Configuration > Catalog > Catalog > Layered Navigation > Display Category Filter). Mit Als Baum anzeigen erscheinen die Kategorien verschachtelt, jeder Zweig lässt sich ohne JavaScript auf- und zuklappen, und der Zweig der aktuellen Kategorie ist geöffnet. Mit Beginnen bei und Baumtiefe wählen Sie den Teil des Baums, mit Alle aufklappen öffnen Sie alles."
+The category tree does not appear,Der Kategoriebaum erscheint nicht
+"The filter markup (ids, data-role attributes and CSS classes such as ln_overlay and layer-product-list) is the one Mageplaza themes style, so the look is kept. The counter text is now translated; set Product Counter to Number to show the number only.","Das Markup der Filter (IDs, data-role-Attribute und CSS-Klassen wie ln_overlay und layer-product-list) ist dasselbe, das Mageplaza-Themes gestalten, das Aussehen bleibt also erhalten. Der Zählertext ist jetzt übersetzt; stellen Sie Produktzähler auf Zahl, um nur die Zahl anzuzeigen."
+The filters are drawn twice,Die Filter werden doppelt angezeigt
+"The price attribute is not filterable, or Price Slider is off.","Das Preisattribut ist nicht filterbar, oder Preisregler ist aus."
+The price filter is a slider with two number fields instead of ranges. It only appears when the price attribute is filterable.,"Der Preisfilter ist ein Schieberegler mit zwei Zahlenfeldern statt Bereichen. Er erscheint nur, wenn das Preisattribut filterbar ist."
+The price slider does not appear,Der Preisregler erscheint nicht
+The settings are not imported: configure Shop Filters per store view. The Mageplaza category field for hidden filters is not migrated either; use Hidden filters on the category.,Die Einstellungen werden nicht importiert: Konfigurieren Sie Shop Filters pro Store-Ansicht. Das Mageplaza-Kategoriefeld für ausgeblendete Filter wird ebenfalls nicht migriert; nutzen Sie Ausgeblendete Filter an der Kategorie.
+"The slider range is the lowest and highest price of the products without the price selection. The chosen range is applied when the visitor lets go, as price=<from>-<to>. The two number fields are for typing. Turn the setting off to get the native price ranges back. If the price attribute is not a filter, there is nothing to show.","Der Bereich des Reglers reicht vom niedrigsten bis zum höchsten Preis der Produkte ohne die Preisauswahl. Der gewählte Bereich wird beim Loslassen angewendet, als price=<von>-<bis>. Die beiden Zahlenfelder dienen zum Eintippen. Schalten Sie die Einstellung aus, um die nativen Preisbereiche zurückzubekommen. Ist das Preisattribut kein Filter, gibt es nichts anzuzeigen."
+"Theme code that reads the Mageplaza settings (layered_navigation/general/...), or overrides Mageplaza templates, no longer has an effect: remove it. To change the markup, override the templates SMCstylus_ShopFilters::layer/*.phtml in your theme.","Theme-Code, der die Mageplaza-Einstellungen liest (layered_navigation/general/...) oder Mageplaza-Templates überschreibt, hat keine Wirkung mehr: entfernen Sie ihn. Um das Markup zu ändern, überschreiben Sie die Templates SMCstylus_ShopFilters::layer/*.phtml in Ihrem Theme."
+"There is no inline script: the widget starts from a JSON block (text/x-magento-init), so a strict Content Security Policy is fine.","Es gibt kein Inline-Skript: Das Widget startet aus einem JSON-Block (text/x-magento-init), eine strikte Content Security Policy ist also unproblematisch."
+"Tick more than one value in a filter. Counters stay right, and old filter links keep working.","Haken Sie mehr als einen Wert in einem Filter an. Die Zähler bleiben korrekt, und alte Filterlinks funktionieren weiter."
+Troubleshooting,Fehlerbehebung
+"What follows each filter value: nothing (Hidden), the number (Number), or the number with a translated text such as ""3 items"" (Number and text).","Was hinter jedem Filterwert steht: nichts (Ausgeblendet), die Zahl (Zahl) oder die Zahl mit einem übersetzten Text wie „3 Artikel“ (Zahl und Text)."
+"Which attributes are filters, and in which order, stays Magento's decision: Stores > Attributes > Product, tab Storefront Properties (Use in Layered Navigation, Use in Search Results Layered Navigation, Position).","Welche Attribute Filter sind und in welcher Reihenfolge, bleibt Magentos Entscheidung: Stores > Attributes > Product, Tab Storefront Properties (Use in Layered Navigation, Use in Search Results Layered Navigation, Position)."
+"With AJAX on, a click requests the same address plus shopfilters=1 with GET and gets the product list and the filters back as JSON. The answer carries the cache headers and tags of the page: the second visitor with the same filters is served from Varnish or the page cache, and saving a product of the category purges it. The address in the browser changes as usual and Back and Forward work. On a network error the browser simply opens the link.","Mit aktivem AJAX fordert ein Klick dieselbe Adresse plus shopfilters=1 per GET an und erhält die Produktliste und die Filter als JSON zurück. Die Antwort trägt die Cache-Header und -Tags der Seite: Der zweite Besucher mit denselben Filtern wird aus Varnish oder dem Seitencache bedient, und das Speichern eines Produkts der Kategorie leert ihn. Die Adresse im Browser ändert sich wie gewohnt, und Zurück und Vor funktionieren. Bei einem Netzwerkfehler öffnet der Browser einfach den Link."
+Works without JavaScript: every filter is a normal link.,Funktioniert ohne JavaScript: Jeder Filter ist ein normaler Link.
+Yes,Ja
+none,keine
+setup:upgrade creates the category field Hidden filters. Open a category page of the shop and tick two values in one filter to check it.,"setup:upgrade legt das Kategoriefeld Ausgeblendete Filter an. Öffnen Sie eine Kategorieseite des Shops und haken Sie zwei Werte in einem Filter an, um es zu prüfen."

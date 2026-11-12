@@ -1,0 +1,73 @@
+<?php
+/**
+ * SMCstylus_ShopFilters – filter block: title, state, clear link, filter list (same DOM as the former Mageplaza one).
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-shop-filters
+ */
+?>
+<?php if ($block->canShowBlock()): ?>
+    <?php
+    /** @var \Magento\LayeredNavigation\Block\Navigation $block */
+    /** @var \Magento\Framework\Escaper $escaper */
+    $layer = $block->getLayer();
+    $applied = $layer->getState()->getFilters();
+    $hidden = $layer->getCurrentCategory()->getData('smc_sf_hide_filters');
+    $hidden = is_array($hidden) ? $hidden : array_filter(array_map('trim', explode(',', (string)$hidden)));
+    $shown = [];
+    foreach ($block->getFilters() as $filter) {
+        $isTree = $filter instanceof \SMCstylus\ShopFilters\Model\Layer\Filter\Category && $filter->isTree();
+        if (($isTree ? $filter->getTree() : $filter->getItemsCount())
+            && !in_array($filter->getRequestVar(), $hidden, true)
+        ) {
+            $shown[] = $filter;
+        }
+    }
+    $openCodes = ['cat', 'size', 'color', 'price'];
+    ?>
+    <div class="block filter<?= $shown ? '' : ' filter-no-options' ?>" id="layered-filter-block"
+         data-mage-init='{"collapsible":{"openedState": "active", "collapsible": true, "active": false, "collateral": { "openedState": "filter-active", "element": "body" } }}'>
+        <div id="ln_overlay" class="ln_overlay">
+            <div class="loader">
+                <img src="<?= $escaper->escapeUrl($block->getViewFileUrl('images/loader-1.gif')) ?>" alt="Loading...">
+            </div>
+        </div>
+        <div class="block-title filter-title" data-count="<?= count($applied) ?>">
+            <strong data-role="title"><?= $escaper->escapeHtml(__('Shop By')) ?></strong>
+        </div>
+        <div class="block-content filter-content"
+             data-mage-init="<?= $escaper->escapeHtmlAttr('{"smcShopFilters":' . $block->getChildBlock('smc_config')->getJson() . '}') ?>">
+            <?= /* @noEscape */ $block->getChildHtml('state') ?>
+            <?php if ($applied): ?>
+                <div class="block-actions filter-actions">
+                    <a href="<?= $escaper->escapeUrl($block->getClearUrl()) ?>" class="action clear filter-clear">
+                        <span><?= $escaper->escapeHtml(__('Clear All')) ?></span>
+                    </a>
+                </div>
+            <?php endif; ?>
+            <?php if ($shown): ?>
+                <strong role="heading" aria-level="2" class="block-subtitle filter-subtitle">
+                    <?= $escaper->escapeHtml(__('Shopping Options')) ?>
+                </strong>
+                <div class="filter-options" id="narrow-by-list" data-role="content">
+                    <?php foreach ($shown as $filter): ?>
+                        <?php $code = (string)$filter->getRequestVar(); ?>
+                        <div data-role="ln_collapsible"
+                             class="filter-options-item <?= in_array($code, $openCodes, true) ? 'active' : '' ?>"
+                             attribute="<?= $escaper->escapeHtmlAttr($code) ?>">
+                            <div data-role="ln_title" class="filter-options-title">
+                                <?= $escaper->escapeHtml(__($filter->getName())) ?>
+                                <span class="toggle"></span>
+                            </div>
+                            <div data-role="ln_content" class="filter-options-content">
+                                <?= /* @noEscape */ $block->getChildBlock('renderer')->setFilter($filter)->render($filter) ?>
+                            </div>
+                        </div>
+                    <?php endforeach; ?>
+                </div>
+            <?php endif; ?>
+        </div>
+    </div>
+<?php endif; ?>

@@ -1,0 +1,85 @@
+//
+// SMCstylus_ShopFilters – storefront styles.
+//
+// @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+// @copyright Copyright (c) 2026 Mihai Calin Simion
+// @license   MIT, see the LICENSE file
+// @link      https://github.com/smcstylus/magento2-shop-filters
+//
+
+// SMCstylus_ShopFilters storefront rules, compiled into the theme's styles-m / styles-l (no extra request).
+// Every rule hangs on markup that exists only when its feature is on.
+// Output once (the common part of styles-m), as the Magento UI library does; breakpoint rules in the media mixins below.
+
+& when (@media-common = true) {
+    // loading overlay: hidden at rest, the widget shows it during a load (the new filter block replaces it hidden).
+    // Only properties a theme rule of the same selector would set too, so a theme's own .ln_overlay styling wins.
+    .ln_overlay {
+        display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 555;
+        background-color: rgba(255, 255, 255, .5);
+    }
+    .ln_overlay .loader { position: absolute; top: 0; right: 0; bottom: 0; left: 0; margin: auto; width: 40px; height: 40px; }
+    .ln_overlay img { max-width: 100%; }
+
+    // price slider: two range inputs stacked on one track, number inputs and label below
+    .ln_slider_container .ln_slider { position: relative; height: 24px; margin: 8px 0 12px; }
+    .ln_slider_container .ln_slider input[type=range] {
+        position: absolute; left: 0; width: 100%; margin: 0; height: 24px;
+        background: none; pointer-events: none; -webkit-appearance: none; appearance: none;
+    }
+    .ln_slider_container .ln_slider input[type=range]::-webkit-slider-thumb { pointer-events: auto; cursor: pointer; }
+    .ln_slider_container .ln_slider input[type=range]::-moz-range-thumb { pointer-events: auto; cursor: pointer; }
+    .ln_slider_container .ln_slider_text { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .ln_slider_container .ln_slider_text input[type=number] { width: 45%; min-width: 0; }
+    .ln_slider_container .smc-slider-label { width: 100%; font-weight: 600; }
+
+    // infinite pagination: the toolbar pager gives way (first page, widget up); scroll mode needs no button
+    #layer-product-list.smc-sf-infinite-on .pages { display: none; }
+    .smc-sf-infinite { text-align: center; margin: 20px 0; min-height: 1px; }
+    .smc-sf-infinite-on .smc-sf-infinite[data-mode=scroll] .smc-sf-load-more { display: none; }
+    .smc-sf-infinite[data-next=""] .smc-sf-load-more,
+    .smc-sf-infinite[data-next=""] .smc-sf-loading { display: none; }
+    .smc-sf-infinite-on .smc-sf-infinite.smc-sf-failed .smc-sf-load-more { display: inline-block; }
+
+    // category tree: nested lists, branches are native details elements
+    .smc-sf-tree .items .items { margin: 0 0 0 14px; padding: 0; list-style: none; }
+    .smc-sf-tree details > summary { cursor: pointer; }
+    .smc-sf-tree .smc-sf-selected { font-weight: 600; }
+
+    // selected-filters bar (display/selected_bar): the block exists only when the option is on
+    .smc-sf-selbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 16px; }
+    .smc-sf-chip {
+        display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px solid #d1d1d1;
+        border-radius: 16px; background: #f5f5f5; color: inherit; font-size: 13px; line-height: 20px; text-decoration: none;
+    }
+    .smc-sf-chip:hover { border-color: #999; text-decoration: none; }
+    .smc-sf-chip-name { opacity: .7; }
+    .smc-sf-chip-x { font-size: 16px; line-height: 1; }
+    .smc-sf-chip-clear { font-size: 13px; text-decoration: underline; }
+
+    // mobile drawer (display/mobile_drawer): button and panel chrome exist only when the option is on, and are
+    // shown by the mobile rules below only
+    .smc-sf-drawer-toggle, .smc-sf-drawer-head, .smc-sf-drawer-foot { display: none; }
+}
+
+// Strictly below 768 px (Magento's own max mixin for @screen__m is inclusive: max-width 768px). Mobile target only:
+// styles-l starts at 768 px.
+& when (@media-target = 'mobile') {
+    @media only screen and (max-width: (@screen__m - 1)) {
+        // off-canvas panel; the body class smc-sf-drawer is added by the widget (no JS = filters stay inline)
+        .smc-sf-drawer-toggle { display: inline-block; margin: 0 0 16px; padding: 8px 18px; cursor: pointer; }
+        body.smc-sf-drawer #layered-filter-block {
+            position: fixed; top: 0; bottom: 0; left: 0; z-index: 100001; width: 85vw; max-width: 360px; margin: 0;
+            padding: 0 16px; overflow-y: auto; background: #fff; box-shadow: 2px 0 12px rgba(0, 0, 0, .25);
+            transform: translateX(-105%); visibility: hidden;
+        }
+        body.smc-sf-drawer-open #layered-filter-block { transform: none; visibility: visible; }
+        body.smc-sf-drawer .smc-sf-drawer-head { display: block; text-align: right; padding: 12px 0; }
+        body.smc-sf-drawer .smc-sf-drawer-foot {
+            display: block; position: sticky; bottom: 0; padding: 12px 0; background: #fff; border-top: 1px solid #e5e5e5;
+        }
+        body.smc-sf-drawer .smc-sf-drawer-apply { width: 100%; }
+        body.smc-sf-drawer-open { overflow: hidden; }
+        body.smc-sf-drawer-open::after { content: ''; position: fixed; inset: 0; z-index: 100000; background: rgba(0, 0, 0, .5); }
+    }
+}

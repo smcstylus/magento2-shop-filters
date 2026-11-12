@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_ShopFilters – Frontend DI: clean-URL redirect, filter URLs, AJAX answer.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-shop-filters
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Catalog\Controller\Category\View">
+        <plugin name="smc_shopfilters_clean_query" type="SMCstylus\ShopFilters\Plugin\Controller\CleanFilterQuery"/>
+    </type>
+    <type name="Magento\CatalogSearch\Controller\Result\Index">
+        <plugin name="smc_shopfilters_clean_query" type="SMCstylus\ShopFilters\Plugin\Controller\CleanFilterQuery"/>
+    </type>
+    <type name="Magento\Catalog\Model\Layer\Filter\Item">
+        <plugin name="smc_shopfilters_item_url" type="SMCstylus\ShopFilters\Plugin\Model\Layer\FilterItemUrl"/>
+    </type>
+    <type name="Magento\Swatches\Block\LayeredNavigation\RenderLayered">
+        <plugin name="smc_shopfilters_swatch_url" type="SMCstylus\ShopFilters\Plugin\Block\SwatchUrl"/>
+    </type>
+    <type name="Magento\Framework\View\Result\Page">
+        <plugin name="smc_shopfilters_ajax_page" type="SMCstylus\ShopFilters\Plugin\Result\AjaxPage"/>
+    </type>
+</config>

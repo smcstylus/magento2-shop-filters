@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_ShopFilters – customer-data sections reloaded after the AJAX wishlist/compare POSTs.
+ * Magento's ajaxComplete handler reloads these together with "messages" (action "*") in one request.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-shop-filters
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Customer:etc/sections.xsd">
+    <action name="smcshopfilters/ajax/wishlist">
+        <section name="wishlist"/>
+    </action>
+    <action name="smcshopfilters/ajax/compare">
+        <section name="compare-products"/>
+    </action>
+</config>

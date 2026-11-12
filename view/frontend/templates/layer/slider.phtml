@@ -1,0 +1,35 @@
+<?php
+/**
+ * SMCstylus_ShopFilters – price slider: two range inputs and two number inputs, applied by the widget on change.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-shop-filters
+ */
+?>
+<?php
+/** @var \Magento\Framework\View\Element\Template $block */
+/** @var \Magento\Framework\Escaper $escaper */
+/** @var \SMCstylus\ShopFilters\Model\Layer\Filter\Price $filter */
+$filter = $block->getFilter();
+$cfg = $filter->getSliderConfig();
+// The handles move freely (step any), so the ends of the range are reachable; the URL carries two decimals.
+$attrs = 'min="' . (float)$cfg['min'] . '" max="' . (float)$cfg['max'] . '"';
+?>
+<div id="ln_slider_container_price" class="ln_slider_container"
+     data-smc-slider="<?= $escaper->escapeHtmlAttr(json_encode($cfg)) ?>">
+    <div id="ln_slider_price" class="ln_slider">
+        <input type="range" step="any" class="smc-slider-from" <?= /* @noEscape */ $attrs ?> value="<?= (float)$cfg['from'] ?>"
+               aria-label="<?= $escaper->escapeHtmlAttr(__('Minimum price')) ?>"/>
+        <input type="range" step="any" class="smc-slider-to" <?= /* @noEscape */ $attrs ?> value="<?= (float)$cfg['to'] ?>"
+               aria-label="<?= $escaper->escapeHtmlAttr(__('Maximum price')) ?>"/>
+    </div>
+    <div id="ln_slider_text_price" class="ln_slider_text">
+        <input type="number" step="0.01" class="smc-slider-from-num" <?= /* @noEscape */ $attrs ?> value="<?= (float)$cfg['from'] ?>"
+               aria-label="<?= $escaper->escapeHtmlAttr(__('Minimum price')) ?>"/>
+        <input type="number" step="0.01" class="smc-slider-to-num" <?= /* @noEscape */ $attrs ?> value="<?= (float)$cfg['to'] ?>"
+               aria-label="<?= $escaper->escapeHtmlAttr(__('Maximum price')) ?>"/>
+        <span class="smc-slider-label"></span>
+    </div>
+</div>

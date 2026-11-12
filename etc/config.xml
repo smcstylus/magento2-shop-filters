@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_ShopFilters – Default settings.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-shop-filters
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <smc_shopfilters>
+            <general>
+                <enabled>1</enabled>
+                <ajax>1</ajax>
+                <ajax_wishlist>1</ajax_wishlist>
+            </general>
+            <display>
+                <counter>number_text</counter>
+                <selected_bar>0</selected_bar>
+                <mobile_drawer>0</mobile_drawer>
+                <keep_scroll>0</keep_scroll>
+            </display>
+            <infinite>
+                <mode>off</mode>
+            </infinite>
+            <price>
+                <slider>1</slider>
+            </price>
+            <category>
+                <render_tree>0</render_tree>
+                <tree_depth>2</tree_depth>
+                <levels>current</levels>
+                <expand>0</expand>
+            </category>
+            <filters>
+                <single_value></single_value>
+            </filters>
+            <limits>
+                <max_values>10</max_values>
+                <max_filters>10</max_filters>
+            </limits>
+        </smc_shopfilters>
+    </default>
+</config>

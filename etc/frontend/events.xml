@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_ShopFilters – adds the layout handle of the filter markup when the module is enabled.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-shop-filters
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+    <event name="layout_load_before">
+        <observer name="smc_shopfilters_layout_handle" instance="SMCstylus\ShopFilters\Observer\AddLayoutHandle"/>
+    </event>
+</config>

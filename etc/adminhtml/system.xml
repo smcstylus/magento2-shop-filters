@@ -1,0 +1,123 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_ShopFilters – System configuration.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-shop-filters
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="smc_shopfilters" translate="label" sortOrder="420" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Shop Filters</label>
+            <tab>smcstylus</tab>
+            <resource>SMCstylus_ShopFilters::config</resource>
+            <group id="general" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>General</label>
+                <field id="enabled" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Enabled</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>No: this store view uses the stock Magento layered navigation.</comment>
+                </field>
+                <field id="ajax" translate="label comment" type="select" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Load Products with AJAX</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>No: every filter click reloads the page.</comment>
+                </field>
+                <field id="ajax_wishlist" translate="label comment" type="select" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>AJAX Wishlist</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Add to the wishlist from the product list without leaving the page.</comment>
+                </field>
+            </group>
+            <group id="display" translate="label" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Display</label>
+                <field id="counter" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Product Counter</label>
+                    <source_model>SMCstylus\ShopFilters\Model\Config\Source\Counter</source_model>
+                    <comment>What is shown after each filter value.</comment>
+                </field>
+                <field id="selected_bar" translate="label comment" type="select" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Selected Filters Bar</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Chips with the chosen values above the product list.</comment>
+                </field>
+                <field id="mobile_drawer" translate="label comment" type="select" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Mobile Drawer</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Filters open in a side drawer on phones.</comment>
+                </field>
+                <field id="keep_scroll" translate="label comment" type="select" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Keep Scroll Position</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>The page does not jump to the top after a filter click.</comment>
+                </field>
+            </group>
+            <group id="infinite" translate="label" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Infinite Pagination</label>
+                <field id="mode" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Mode</label>
+                    <source_model>SMCstylus\ShopFilters\Model\Config\Source\InfiniteMode</source_model>
+                    <comment>Off, a Load more button, or loading on scroll.</comment>
+                </field>
+            </group>
+            <group id="price" translate="label" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Price</label>
+                <field id="slider" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Price Slider</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>A slider for the price filter.</comment>
+                </field>
+            </group>
+            <group id="category" translate="label" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Category Filter</label>
+                <field id="render_tree" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Render as Tree</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Show the category filter as a tree instead of a flat list.</comment>
+                </field>
+                <field id="tree_depth" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Tree Depth</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-1-5</validate>
+                    <comment>1 to 5 levels.</comment>
+                </field>
+                <field id="levels" translate="label comment" type="select" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Start From</label>
+                    <source_model>SMCstylus\ShopFilters\Model\Config\Source\CategoryLevels</source_model>
+                    <comment>The root category, or the current one.</comment>
+                </field>
+                <field id="expand" translate="label comment" type="select" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Expand All</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Open all tree branches at once.</comment>
+                </field>
+            </group>
+            <group id="filters" translate="label" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Filters</label>
+                <field id="single_value" translate="label comment" type="multiselect" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Single-Value Attributes</label>
+                    <source_model>SMCstylus\ShopFilters\Model\Config\Source\FilterableAttributes</source_model>
+                    <can_be_empty>1</can_be_empty>
+                    <comment>These filters allow ONE value at a time. Every other filter allows several.</comment>
+                </field>
+            </group>
+            <group id="limits" translate="label" sortOrder="70" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Limits</label>
+                <field id="max_values" translate="label comment" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Maximum Values per Filter</label>
+                    <validate>required-entry validate-digits validate-greater-than-zero</validate>
+                    <comment>Safety limit: a link with more values in one filter is cut to this number.</comment>
+                </field>
+                <field id="max_filters" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Maximum Active Filters</label>
+                    <validate>required-entry validate-digits validate-greater-than-zero</validate>
+                    <comment>Safety limit: a link with more filters is cut to this number.</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

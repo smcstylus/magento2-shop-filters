@@ -1,0 +1,13 @@
+SMCstylus_ShopFilters
+Copyright (c) 2026 Mihai Calin Simion (SMCstylus, https://smcstylus.com)
+Licensed under the MIT License, see LICENSE.
+
+This module includes parts that come from others, each under its own licence:
+
+view/frontend/web/js/toolbar-mixin.js (changeUrl)
+    Derived from the GET branch of changeUrl in Magento_Catalog's
+    view/frontend/web/js/product/list/toolbar.js, with the final page change
+    replaced by an AJAX load.
+    Copyright (c) Magento, Inc. Used under the Open Software License 3.0
+    (OSL-3.0): https://opensource.org/licenses/OSL-3.0 and the Academic Free
+    License 3.0 (AFL-3.0): https://opensource.org/licenses/AFL-3.0

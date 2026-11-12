@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_ShopFilters – Global DI: our filters in the category and search filter lists.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-shop-filters
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <virtualType name="categoryFilterList" type="Magento\Catalog\Model\Layer\FilterList">
+        <arguments>
+            <argument name="filters" xsi:type="array">
+                <item name="category" xsi:type="string">SMCstylus\ShopFilters\Model\Layer\Filter\Category</item>
+                <item name="attribute" xsi:type="string">SMCstylus\ShopFilters\Model\Layer\Filter\Attribute</item>
+                <item name="price" xsi:type="string">SMCstylus\ShopFilters\Model\Layer\Filter\Price</item>
+            </argument>
+        </arguments>
+    </virtualType>
+    <virtualType name="searchFilterList" type="Magento\Catalog\Model\Layer\FilterList">
+        <arguments>
+            <argument name="filters" xsi:type="array">
+                <item name="category" xsi:type="string">SMCstylus\ShopFilters\Model\Layer\Filter\Category</item>
+                <item name="attribute" xsi:type="string">SMCstylus\ShopFilters\Model\Layer\Filter\Attribute</item>
+                <item name="price" xsi:type="string">SMCstylus\ShopFilters\Model\Layer\Filter\Price</item>
+            </argument>
+        </arguments>
+    </virtualType>
+</config>

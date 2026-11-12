@@ -1,0 +1,46 @@
+<?php
+/**
+ * SMCstylus_ShopFilters – category filter as a tree: nested lists, a native details element per branch (no script).
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-shop-filters
+ */
+?>
+<?php
+/** @var \Magento\Framework\View\Element\Template $block */
+/** @var \Magento\Framework\Escaper $escaper */
+/** @var \SMCstylus\ShopFilters\ViewModel\Counter $counter */
+$counter = $block->getData('smc_counter');
+$mode = $counter->mode();
+$link = function (array $node) use ($escaper, $counter, $mode): string {
+    $html = '<a href="' . $escaper->escapeUrl($node['url']) . '" rel="nofollow"'
+        . ($node['selected'] ? ' class="smc-sf-selected"' : '') . '>' . $escaper->escapeHtml($node['label']);
+    if ($mode !== 'hidden') {
+        $html .= ' <span class="count">' . (int)$node['count'];
+        if ($mode === 'number_text') {
+            $html .= ' <span class="filter-count-label">' . $escaper->escapeHtml($counter->label((int)$node['count'])) . '</span>';
+        }
+        $html .= '</span>';
+    }
+    return $html . '</a>';
+};
+$render = function (array $nodes) use (&$render, $link): string {
+    $html = '<ol class="items">';
+    foreach ($nodes as $node) {
+        $html .= '<li class="item smc-sf-node' . ($node['selected'] ? ' smc-sf-node-selected' : '') . '" data-category="' . (int)$node['id'] . '">';
+        if ($node['children']) {
+            $html .= '<details' . ($node['open'] ? ' open="open"' : '') . '><summary>' . $link($node) . '</summary>'
+                . $render($node['children']) . '</details>';
+        } else {
+            $html .= $link($node);
+        }
+        $html .= '</li>';
+    }
+    return $html . '</ol>';
+};
+?>
+<div class="smc-sf-tree">
+    <?= /* @noEscape */ $render($block->getFilter()->getTree()) ?>
+</div>

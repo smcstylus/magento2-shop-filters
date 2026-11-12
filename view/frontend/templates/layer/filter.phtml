@@ -1,0 +1,52 @@
+<?php
+/**
+ * SMCstylus_ShopFilters – filter values: checkbox or radio, link, counter.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-shop-filters
+ */
+?>
+<?php
+/** @var \Magento\Framework\View\Element\Template $block */
+/** @var \Magento\Framework\Escaper $escaper */
+/** @var \SMCstylus\ShopFilters\ViewModel\Counter $counter */
+/** @var \Magento\Catalog\Model\Layer\Filter\Item[] $filterItems */
+$counter = $block->getData('smc_counter');
+$code = (string)$block->getFilter()->getRequestVar();
+$single = $counter->isSingleValue($code);
+$mode = $counter->mode();
+?>
+<?php if ($block->getFilter() instanceof \SMCstylus\ShopFilters\Model\Layer\Filter\Category && $block->getFilter()->isTree()): ?>
+    <?= /* @noEscape */ $block->fetchView($block->getTemplateFile('SMCstylus_ShopFilters::layer/category-tree.phtml')) ?>
+<?php elseif ($block->getFilter() instanceof \SMCstylus\ShopFilters\Model\Layer\Filter\Price && $block->getFilter()->isSlider()): ?>
+    <?= /* @noEscape */ $block->fetchView($block->getTemplateFile('SMCstylus_ShopFilters::layer/slider.phtml')) ?>
+<?php else: ?>
+<ol class="items">
+    <?php foreach ($filterItems as $filterItem): ?>
+        <?php
+        $count = (int)$filterItem->getCount();
+        $selected = (bool)$filterItem->getData('smc_selected');
+        ?>
+        <li class="item">
+            <input type="<?= $single ? 'radio' : 'checkbox' ?>"
+                <?= $single ? 'name="' . $escaper->escapeHtmlAttr($code) . '"' : '' ?>
+                <?= $selected ? 'checked="checked"' : '' ?>
+                <?= ($count > 0 || $selected) ? '' : 'disabled="disabled"' ?> />
+            <a href="<?= $escaper->escapeUrl($filterItem->getUrl()) ?>" rel="nofollow">
+                <?= /* @noEscape */ $filterItem->getLabel() ?>
+                <?php if ($mode !== 'hidden'): ?>
+                    <span class="count"><?= (int)$count ?>
+                        <?php if ($mode === 'number_text'): ?>
+                            <span class="filter-count-label">
+                                <?= $escaper->escapeHtml($counter->label($count)) ?>
+                            </span>
+                        <?php endif; ?>
+                    </span>
+                <?php endif; ?>
+            </a>
+        </li>
+    <?php endforeach ?>
+</ol>
+<?php endif; ?>
