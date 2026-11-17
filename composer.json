@@ -2,7 +2,7 @@
     "name": "smcstylus/module-shop-filters",
     "description": "SMCstylus Shop Filters (Magento 2) – layered navigation with multi-value filters, AJAX product list, price slider and category tree, every setting per store view.",
     "type": "magento2-module",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "license": "MIT",
     "require": {
         "php": "~8.1.0||~8.2.0",
@@ -52,7 +52,7 @@
         "smcstylus": {
             "icon_class": "ri-equalizer-line",
             "menu_group": "catalog",
-            "release_date": "2026-11-12",
+            "release_date": "2026-11-17",
             "urls": {
                 "repository": "https://github.com/smcstylus/magento2-shop-filters",
                 "docs": "https://github.com/smcstylus/magento2-shop-filters#readme",

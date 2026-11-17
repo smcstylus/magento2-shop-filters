@@ -7,7 +7,7 @@ No: this store view uses the stock Magento layered navigation.,No: this store vi
 Load Products with AJAX,Load Products with AJAX
 No: every filter click reloads the page.,No: every filter click reloads the page.
 AJAX Wishlist,AJAX Wishlist
-Add to the wishlist from the product list without leaving the page.,Add to the wishlist from the product list without leaving the page.
+Add to or remove from the wishlist on any page without leaving it.,Add to or remove from the wishlist on any page without leaving it.
 Display,Display
 Product Counter,Product Counter
 What is shown after each filter value.,What is shown after each filter value.
@@ -182,3 +182,6 @@ Works without JavaScript: every filter is a normal link.,Works without JavaScrip
 Yes,Yes
 none,none
 setup:upgrade creates the category field Hidden filters. Open a category page of the shop and tick two values in one filter to check it.,setup:upgrade creates the category field Hidden filters. Open a category page of the shop and tick two values in one filter to check it.
+Sign in to save products to your wish list.,Sign in to save products to your wish list.
+Sign In,Sign In
+We can't update your wish list right now.,We can't update your wish list right now.

@@ -26,4 +26,8 @@
     <type name="Magento\Framework\View\Result\Page">
         <plugin name="smc_shopfilters_ajax_page" type="SMCstylus\ShopFilters\Plugin\Result\AjaxPage"/>
     </type>
+    <type name="Magento\Wishlist\CustomerData\Wishlist">
+        <plugin name="smc_shopfilters_wishlist_product_ids"
+                type="SMCstylus\ShopFilters\Plugin\CustomerData\WishlistProductIds"/>
+    </type>
 </config>

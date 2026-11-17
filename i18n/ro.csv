@@ -7,7 +7,7 @@ No: this store view uses the stock Magento layered navigation.,Nu: acest store v
 Load Products with AJAX,Încarcă produsele cu AJAX
 No: every filter click reloads the page.,Nu: fiecare click pe un filtru reîncarcă pagina.
 AJAX Wishlist,Wishlist cu AJAX
-Add to the wishlist from the product list without leaving the page.,Adaugă în wishlist din lista de produse fără să părăsești pagina.
+Add to or remove from the wishlist on any page without leaving it.,"Adaugă sau scoate din wishlist de pe orice pagină, fără să o părăsești."
 Display,Afișare
 Product Counter,Contor de produse
 What is shown after each filter value.,Ce apare după fiecare valoare de filtru.
@@ -182,3 +182,6 @@ Works without JavaScript: every filter is a normal link.,Funcționează fără J
 Yes,Da
 none,niciunul
 setup:upgrade creates the category field Hidden filters. Open a category page of the shop and tick two values in one filter to check it.,setup:upgrade creează câmpul de categorie Filtre ascunse. Deschide o pagină de categorie din magazin și bifează două valori într-un filtru ca să verifici.
+Sign in to save products to your wish list.,Autentifică-te ca să salvezi produse în lista de dorințe.
+Sign In,Autentificare
+We can't update your wish list right now.,Momentan nu putem actualiza lista de dorințe.

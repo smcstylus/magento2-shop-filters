@@ -14,12 +14,11 @@ define([
     'jquery',
     'mage/accordion',
     'Magento_PageCache/js/form-key-provider',
-    'Magento_Customer/js/customer-data',
     'Magento_Catalog/js/price-utils',
     'mage/cookies',
     'mage/dataPost',
     'jquery-ui-modules/widget'
-], function ($, accordion, formKeyInit, customerData, priceUtils) {
+], function ($, accordion, formKeyInit, priceUtils) {
     'use strict';
 
     var PRODUCTS = '#layer-product-list',
@@ -32,8 +31,7 @@ define([
         request = null,
         bound = false,
         scrollQueued = false,
-        ajaxWishlist = false,
-        wishlistActive = true;
+        ajaxWishlist = false; // the AJAX Wishlist setting also covers the compare link
 
     /**
      * @returns {Object|null} the widget that handles AJAX loads, if any is on the page
@@ -162,11 +160,11 @@ define([
     }
 
     /**
-     * Heart / compare link: POST to the module (form key from the cookie), the page stays where it is. A guest keeps
-     * the stock flow for the wishlist (login page), and so does every visitor when the wishlist is off.
-     * Answers (see Controller/Ajax/Wishlist.php): success = added; failure = nothing added, the stock data-post form is
+     * Compare link: POST to the module (form key from the cookie), the page stays where it is (the heart is handled by
+     * wishlist-state.js on every page).
+     * Answers (see Controller/Ajax/Compare.php): success = added; failure = nothing added, the stock data-post form is
      * submitted (an expired session included); failure + handled = server error after which the product may already be
-     * in the wishlist: no retry (it would add it twice), the queued error message shows through the sections reload.
+     * in the list: no retry, the queued error message shows through the sections reload.
      * An HTTP 5xx is treated like handled for the same reason; any other HTTP failure falls back to the stock form.
      * One request per link at a time: a double click sends one POST.
      *
@@ -174,7 +172,6 @@ define([
      */
     function onActionClick(event) {
         var link = $(this),
-            wishlist = link.hasClass('towishlist'),
             post;
 
         try {
@@ -182,9 +179,7 @@ define([
         } catch (e) {
             return;
         }
-        if (!ajaxWishlist || !isPlainClick(event)
-            || (wishlist && (!wishlistActive || !customerData.get('customer')().firstname))
-        ) {
+        if (!ajaxWishlist || !isPlainClick(event)) {
             return;
         }
         event.preventDefault();
@@ -194,7 +189,7 @@ define([
         }
         link.data('smcBusy', true);
         $.ajax({
-            url: window.BASE_URL + 'smcshopfilters/ajax/' + (wishlist ? 'wishlist' : 'compare'),
+            url: window.BASE_URL + 'smcshopfilters/ajax/compare',
             method: 'POST',
             dataType: 'json',
             data: {product: post.data.product, form_key: $.mage.cookies.get('form_key')}
@@ -408,7 +403,7 @@ define([
 
     function bind() {
         $(PRODUCTS)
-            .on('click.smcShopFilters', 'a.action.towishlist, a.action.tocompare', onActionClick);
+            .on('click.smcShopFilters', 'a.action.tocompare', onActionClick);
         $(document)
             .on('click.smcShopFilters', '#layered-filter-block .filter-content a', onLinkClick)
             .on('click.smcShopFilters', PRODUCTS + ' .pages a', onLinkClick)
@@ -432,9 +427,8 @@ define([
         options: {
             ajax: true,
             keepScroll: false,
-            drawer: null,
             ajaxWishlist: true,
-            wishlistActive: true,
+            drawer: null,
             infiniteMode: 'off',
             activeItems: []
         },
@@ -447,7 +441,6 @@ define([
             });
 
             ajaxWishlist = !!this.options.ajaxWishlist;
-            wishlistActive = this.options.wishlistActive !== false;
             this._drawer();
 
             if (!bound) {

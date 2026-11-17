@@ -15,7 +15,6 @@ use Magento\Catalog\Model\Layer\Resolver;
 use Magento\Framework\Serialize\Serializer\Json;
 use Magento\Framework\View\Element\Template;
 use Magento\Framework\View\Element\Template\Context;
-use Magento\Wishlist\Helper\Data as WishlistHelper;
 use SMCstylus\ShopFilters\Model\Config as ModuleConfig;
 
 class Config extends Template
@@ -28,7 +27,6 @@ class Config extends Template
      * @param Resolver $layerResolver
      * @param ModuleConfig $config
      * @param Json $json
-     * @param WishlistHelper $wishlistHelper
      * @param array $data
      */
     public function __construct(
@@ -36,7 +34,6 @@ class Config extends Template
         private readonly Resolver $layerResolver,
         private readonly ModuleConfig $config,
         private readonly Json $json,
-        private readonly WishlistHelper $wishlistHelper,
         array $data = []
     ) {
         parent::__construct($context, $data);
@@ -51,7 +48,6 @@ class Config extends Template
         return $this->json->serialize([
             'ajax' => $this->config->isAjax(),
             'ajaxWishlist' => $this->config->isAjaxWishlist(),
-            'wishlistActive' => $this->wishlistHelper->isAllow(), // off: the heart keeps Magento's own flow
             'infiniteMode' => $this->config->getInfiniteMode(),
             'keepScroll' => $this->config->isKeepScroll(),
             'drawer' => $this->config->isMobileDrawer() ? [

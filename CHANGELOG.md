@@ -4,6 +4,22 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.1.0] - 2026-11-17
+
+### Added
+- Wishlist hearts on every page (product list, product page, widgets) show whether the product is already in the
+  customer's wishlist (class `active`, `aria-pressed`), also on pages served from the full page cache: the
+  `wishlist` section carries every product id of the wishlist (`product_ids`).
+- With AJAX Wishlist on, a click on a filled heart removes the product, on an empty one adds it, without leaving the
+  page; the heart changes at once and goes back if the server refuses. A guest, or a customer whose session expired,
+  gets a short note with a sign-in link. With the setting off, Magento's own add stays and a filled heart opens the
+  wishlist.
+- Translations of the new texts (en, ro, fr, de, it).
+
+### Changed
+- Adding a product that is already in the wishlist changes nothing (Magento's add would raise its quantity).
+- No success message after a heart click: the heart itself is the feedback.
+
 ## [1.0.0] - 2026-11-12
 
 First release, under the MIT licence. Needs SMCstylus Main Core 1.27.0 or later. Replaces Mageplaza Layered

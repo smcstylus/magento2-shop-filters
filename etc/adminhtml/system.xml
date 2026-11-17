@@ -31,7 +31,7 @@
                 <field id="ajax_wishlist" translate="label comment" type="select" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
                     <label>AJAX Wishlist</label>
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
-                    <comment>Add to the wishlist from the product list without leaving the page.</comment>
+                    <comment>Add to or remove from the wishlist on any page without leaving it.</comment>
                 </field>
             </group>
             <group id="display" translate="label" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">

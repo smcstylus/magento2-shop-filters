@@ -79,7 +79,7 @@ A Load more button or loading on scroll, or plain pagination.
 <td valign="top">
 
 ### ❤️ AJAX wishlist
-Add to the wishlist or compare list from the product list without leaving the page.
+Hearts on every page show what is already in the wishlist; one click adds or removes the product without leaving the page.
 
 </td>
 <td valign="top">
@@ -166,7 +166,7 @@ store view.
 |---|---|---|---|
 | General | Enabled | Yes | No: the store view uses the stock Magento layered navigation. |
 | General | Load Products with AJAX | Yes | Filter clicks, sorting, page size and pagination update the list without a page load. |
-| General | AJAX Wishlist | Yes | A logged-in customer adds to the wishlist or compare list and stays on the page. |
+| General | AJAX Wishlist | Yes | A logged-in customer adds to or removes from the wishlist (any page) and adds to the compare list (product list), and stays on the page; a guest gets a sign-in note. |
 | Display | Product Counter | Number and text | After each value: nothing, the number, or the number with a translated text ("3 items"). |
 | Display | Selected Filters Bar | No | Chips with the chosen values above the product list, and Clear all. |
 | Display | Mobile Drawer | No | Below 768 px the filters open in a side drawer. |

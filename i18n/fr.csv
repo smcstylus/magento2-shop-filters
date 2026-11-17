@@ -7,7 +7,7 @@ No: this store view uses the stock Magento layered navigation.,Non : cette vue u
 Load Products with AJAX,Charger les produits avec AJAX
 No: every filter click reloads the page.,Non : chaque clic sur un filtre recharge la page.
 AJAX Wishlist,Liste de souhaits en AJAX
-Add to the wishlist from the product list without leaving the page.,Ajoutez à la liste de souhaits depuis la liste de produits sans quitter la page.
+Add to or remove from the wishlist on any page without leaving it.,"Ajoutez à la liste de souhaits ou retirez-en depuis n'importe quelle page, sans la quitter."
 Display,Affichage
 Product Counter,Compteur de produits
 What is shown after each filter value.,Ce qui s'affiche après chaque valeur de filtre.
@@ -182,3 +182,6 @@ Works without JavaScript: every filter is a normal link.,Fonctionne sans JavaScr
 Yes,Oui
 none,aucun
 setup:upgrade creates the category field Hidden filters. Open a category page of the shop and tick two values in one filter to check it.,setup:upgrade crée le champ de catégorie Filtres masqués. Ouvrez une page de catégorie de la boutique et cochez deux valeurs dans un filtre pour vérifier.
+Sign in to save products to your wish list.,Connectez-vous pour enregistrer des produits dans votre liste de souhaits.
+Sign In,Se connecter
+We can't update your wish list right now.,Nous ne pouvons pas mettre à jour votre liste de souhaits pour le moment.
